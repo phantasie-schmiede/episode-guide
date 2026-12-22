@@ -82,21 +82,21 @@
                 <frontendTemplates:component.button
                 additionalClasses="bg-secondary-subtle"
                 href="{f:uri.action(action: 'list')}"
-                iconIdentifier="templates-arrow-left"
+                iconIdentifier="frontend-templates-arrow-left"
                 label="{foundation:translate(id: 'show:backToList')}"
                 spinnerText="{foundation:translate(id: 'show:backToList')}"
                 tag="a" />
             <frontendTemplates:component.button
                 additionalClasses="bg-primary-subtle ms-2"
                 href="{f:uri.action(action: 'edit', arguments: '{series: series}')}"
-                iconIdentifier="templates-pencil"
+                iconIdentifier="frontend-templates-pencil"
                 label="{foundation:translate(id: 'show:edit')}"
                 spinnerText="{foundation:translate(id: 'show:edit')}"
                 tag="a" />
             <frontendTemplates:component.button
                 additionalClasses="bg-success-subtle ms-2"
                 href="{f:uri.action(action: 'new', controller: 'Season', arguments: {newSeason: {series: series}})}"
-                iconIdentifier="templates-plus-lg"
+                iconIdentifier="frontend-templates-plus-lg"
                 label="{foundation:translate(id: 'show:addSeason')}"
                 spinnerText="{foundation:translate(id: 'show:addSeason')}"
                 tag="a" />
@@ -114,7 +114,7 @@
                 arguments="{
                     classes: 'bg-danger btn ms-auto',
                     modalId: 'delete-series-{series.uid}-modal',
-                    text: '{frontendTemplates:svgIcon(identifier: \'templates-trash\')} {foundation:translate(id: \'show:delete\')}',
+                    text: '{frontendTemplates:svgIcon(identifier: \'frontend-templates-trash\')} {foundation:translate(id: \'show:delete\')}',
                     title: '{foundation:translate(id: \'show:delete\')}'
                 }"
                 partial="Component/Modal/Toggle" />

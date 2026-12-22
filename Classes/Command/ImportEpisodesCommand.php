@@ -104,7 +104,7 @@ class ImportEpisodesCommand extends Command
                 'UID',
                 'Title',
             ],
-            $seriesRows
+            $seriesRows,
         );
 
         $seriesUid = (int)$io->ask(
@@ -122,7 +122,7 @@ class ImportEpisodesCommand extends Command
                 }
 
                 return $uid;
-            }
+            },
         );
 
         $selectedSeries = $seriesByUid[$seriesUid];
@@ -161,7 +161,7 @@ class ImportEpisodesCommand extends Command
                 'Title',
                 'Season number',
             ],
-            $seasonRows
+            $seasonRows,
         );
 
         $seasonUid = (int)$io->ask(
@@ -179,7 +179,7 @@ class ImportEpisodesCommand extends Command
                 }
 
                 return $uid;
-            }
+            },
         );
 
         $selectedSeason = $seasonByUid[$seasonUid];
@@ -246,7 +246,7 @@ class ImportEpisodesCommand extends Command
                 'Title',
                 'File',
             ],
-            $resultRows
+            $resultRows,
         );
         $io->success(sprintf('%d episodes were imported.', count($importedEpisodes)));
 

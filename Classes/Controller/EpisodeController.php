@@ -11,7 +11,6 @@ declare(strict_types=1);
 
 namespace PSBits\EpisodeGuide\Controller;
 
-use InvalidArgumentException;
 use PSBits\EpisodeGuide\Domain\Model\Episode;
 use PSBits\EpisodeGuide\Domain\Repository\EpisodeRepository;
 use PSBits\Foundation\Attribute\PluginAction;
@@ -30,7 +29,6 @@ class EpisodeController extends ActionController
 
     /**
      * @throws IllegalObjectTypeException
-     * @throws InvalidArgumentException
      */
     #[PluginAction(uncached: true)]
     public function createAction(Episode $episode): ResponseInterface
@@ -43,7 +41,6 @@ class EpisodeController extends ActionController
 
     /**
      * @throws IllegalObjectTypeException
-     * @throws InvalidArgumentException
      */
     #[PluginAction(uncached: true)]
     public function deleteAction(Episode $episode): ResponseInterface
@@ -81,7 +78,6 @@ class EpisodeController extends ActionController
 
     /**
      * @throws IllegalObjectTypeException
-     * @throws InvalidArgumentException
      * @throws UnknownObjectException
      */
     #[PluginAction(uncached: true)]

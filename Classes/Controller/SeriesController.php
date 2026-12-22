@@ -56,7 +56,6 @@ class SeriesController extends ActionController
 
     /**
      * @throws IllegalObjectTypeException
-     * @throws InvalidArgumentException
      */
     #[PluginAction(uncached: true)]
     public function createAction(Series $series): ResponseInterface
@@ -69,7 +68,6 @@ class SeriesController extends ActionController
 
     /**
      * @throws IllegalObjectTypeException
-     * @throws InvalidArgumentException
      */
     #[PluginAction(uncached: true)]
     public function deleteAction(Series $series): ResponseInterface
@@ -174,7 +172,6 @@ class SeriesController extends ActionController
 
     /**
      * @throws IllegalObjectTypeException
-     * @throws InvalidArgumentException
      * @throws UnknownObjectException
      */
     #[PluginAction(uncached: true)]

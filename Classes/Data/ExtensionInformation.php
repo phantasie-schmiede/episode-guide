@@ -41,7 +41,7 @@ class ExtensionInformation extends AbstractExtensionInformation
                     EpisodeController::class,
                 ],
                 name       : 'Series',
-            )
+            ),
         );
     }
 }
